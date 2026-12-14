@@ -1,23 +1,20 @@
-HANISH DENTAL CLINIC — STATIC MULTI-PAGE WEBSITE
+ADVICE ON AI — STATIC MULTI-PAGE WEBSITE
 
-Files:
-- index.html       Home page
-- about.html       About the clinic
-- services.html    Services page
-- contact.html     Contact details and appointment request form
-- styles.css       Shared responsive styles
-- assets/logo.svg  Horizontal blue/teal clinic logo
+Pages:
+- index.html (Home)
+- about.html (About)
+- courses.html (Training topics)
+- contact.html (Contact)
 
-HOW TO USE
+How to use:
 1. Extract the ZIP file.
-2. Open index.html in a web browser.
-3. To publish, upload all files and the assets folder together to your web host.
+2. Keep the assets, css and js folders in the same directory as the HTML pages.
+3. Open index.html in a browser, or upload the complete folder to your static web host.
 
-IMPORTANT CUSTOMIZATION
-- In contact.html, replace clinic@example.com with the clinic's real email address.
-- Replace the sample address, phone number and opening hours with verified clinic details.
-- The appointment form uses the visitor's email app (mailto). It does not store submissions.
-- This is a basic HTML/CSS/JavaScript website with no database or backend.
+No database, server, framework or build process is required.
+Before publishing:
+- Replace YOUR_EMAIL@example.com in js/main.js with your official contact email.
+- Update the placeholder contact details in contact.html.
+- Add confirmed course dates, fees and trainer details as needed.
 
-LOGO
-The supplied logo is recreated as an SVG in the same horizontal blue/teal style and tagline from the earlier logo concept. Replace assets/logo.svg with the original logo file if you have it.
+The contact form uses the visitor's email application (mailto); it does not store or submit data to a server.
